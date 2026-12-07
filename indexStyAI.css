@@ -1,0 +1,106 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 16px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.container {
+  flex-grow: 1;
+  min-height: 200px;
+}
+
+.titleContainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.homeButton {
+  flex-grow: 0;
+  margin: 3px;
+  background-color: transparent;
+  border-radius: 0%;
+  border-color: transparent;
+  text-decoration-color: transparent;
+  padding: 0;
+  width: clamp(36px, 5vw, 50px);
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+}
+
+.homeButton img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.titleText {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 3.1rem);
+  font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
+  color: rgb(137, 145, 239);
+  padding: 2px 0 0 0;
+}
+
+.button {
+  background-color: rgb(137, 145, 239);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 20px auto;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: background-color 0.3s, transform 0.15s;
+}
+
+.button:hover {
+  background-color: rgb(115, 125, 234);
+  transform: scale(1.03);
+}
+
+.img {
+  display: block;
+  margin: 12px auto;
+  width: min(70vw, 240px);
+  height: auto;
+  border-radius: 5px;
+}
+
+.title {
+  width: 100%;
+  font-size: clamp(2.2rem, 7vw, 5.5rem);
+  font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
+  margin: 16px 0;
+}
+
+.aboutButton {
+  color: rgb(137, 145, 239);
+  margin-left: auto;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
