@@ -11,8 +11,7 @@
     <!-- Favicon & Stylesheet -->
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="indexSty.css">
-    <link rel="stylesheet" href="https://pyscript.net/releases/2024.10.1/core.css">
-    <script type="module" src="https://pyscript.net/releases/2024.10.1/core.js"></script>
+
 </head>
 
 <body style="background-color:rgb(27, 27, 27)">
@@ -33,10 +32,10 @@
 
     <main>
         <h1 class="title" style="color: rgb(137, 145, 239)">Music Recommendation</h1>
-        <p style="color: rgb(137, 145, 239)"">you should listen to your mom.</p>
+        <p id = "description" style="color: rgb(137, 145, 239)">you should listen to your mom.</p>
         <div>
-            <img class = " img" src="./images/travisscott.jpg" alt="twavis scott">
-            <a href=" https://www.youtube.com/watch?v=7D2EXWyj6q0" class="button" ">Buttonohyeah</a>
+            <img class = "img" src="./images/travisscott.jpg" alt="twavis scott">
+            <a id="songButton">Buttonohyeah</a>
         </div>
         
 
@@ -48,7 +47,8 @@
     </footer>
 
     <!-- Scripts placed at the bottom to prevent render-blocking -->
-    <script src=" script.js"></script>
+    <script src="script.js"></script>
+    
 </body>
 
 </html>
