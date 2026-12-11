@@ -55,15 +55,18 @@
  }
 
  #songButton {
+  display: block;
    background-color: rgb(137, 145, 239);
    border: none;
    color: white;
    padding: 15px 32px;
+   width: min(9 0vw, 100px);
+   height: auto;
    text-align: center;
    text-decoration: none;
    display: inline-block;
    font-size: 16px;
-   margin: 20px 500px;
+   margin: 20px auto;
    cursor: pointer;
    border-radius: 12px;
    transition: background-color 0.3s;
@@ -71,21 +74,24 @@
 
  #songButton:hover {
    background-color: rgb(115, 125, 234);
-   margin: 19px 500px;
+   margin: 20px auto;
    padding: 16px 33px 16px 33px;
  }
 
 
  .img {
-   margin: 5px 500px;
-   width: 200px;
-   border-radius: 5px;
+  display: block;
+  width: min(70vw, 200px);
+  height: auto;
+  margin: 12px auto;
+  border-radius: 5%;
+}
 
- }
+ 
 
  .title {
-   width: 400%;
-   font-size: 100px;
+   width: 100%;
+   font-size: clamp(2rem, 7vw, 6.25rem);
    font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
    margin: 0px 0px 0px;
  }
@@ -95,4 +101,11 @@
    margin-left: auto;
    width: 120%;
    font-size: 20px;
+ }
+
+ @media(max-width: 600px){
+  .button{
+    width: 100%;
+    max-width: 300px;
+  }
  }
