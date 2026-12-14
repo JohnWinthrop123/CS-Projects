@@ -29,7 +29,7 @@
 
  .homeButton {
    flex-grow: 0;
-   margin: 3px;
+   margin: clamp();
    background-color: transparent;
    border-radius: 0%;
    border-color: transparent;
@@ -42,7 +42,7 @@
  }
  .homeButton img {
    display: block;
-   width: 100%;
+   width: clamp(1.5rem, 4vw, 3.1rem);
    display: block;
  }
 
@@ -57,14 +57,12 @@
  #songButton {
   display: block;
    background-color: rgb(137, 145, 239);
-   border: none;
    color: white;
    padding: 15px 32px;
-   width: min(9 0vw, 100px);
+   width: min(70vw, 200px);
    height: auto;
    text-align: center;
-   text-decoration: none;
-   display: inline-block;
+   display: block;
    font-size: 16px;
    margin: 20px auto;
    cursor: pointer;
@@ -74,6 +72,7 @@
 
  #songButton:hover {
    background-color: rgb(115, 125, 234);
+   align-items: right;
    margin: 20px auto;
    padding: 16px 33px 16px 33px;
  }
@@ -81,6 +80,7 @@
 
  .img {
   display: block;
+  align-items: center;
   width: min(70vw, 200px);
   height: auto;
   margin: 12px auto;
