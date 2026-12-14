@@ -15,11 +15,6 @@
    text-align: left;
  }
 
- .container {
-   flex-grow: 1;
-   height: 200px;
- }
-
  .titleContainer {
    display: flex;
    align-items: left;
@@ -29,13 +24,13 @@
 
  .homeButton {
    flex-grow: 0;
-   margin: 3px;
+   margin: clamp();
    background-color: transparent;
    border-radius: 0%;
    border-color: transparent;
    text-decoration-color: transparent;
    padding: 0px 0px 0px;
-   width: clamp(36px, 20vw, 50px);
+   width: 48px;
    height: auto;
    display: inline-flex;
    align-items: center;
@@ -46,24 +41,49 @@
    display: block;
  }
 
- .titleText {
-   margin: 0px;
-   font-size: clamp(1.5rem, 4vw, 3.1rem);
-   font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
-   color: rgb(137, 145, 239);
-   padding: 2px 0px 0px 0px;
+ .logInButton {
+   margin-left: auto;
+  flex-grow: 0;
+  flex-shrink: 0;
+  width: 48px;
+   margin: clamp();
+   background-color: transparent;
+   border-radius: 0%;
+   border-color: transparent;
+   text-decoration-color: transparent;
+   padding: 0px 0px 0px;
+   width: clamp(36px, 22vw, 50px);
+   height: auto;
+   display: inline-flex;
+   align-items: center;
  }
 
+ .logInButton img {
+   display: block;
+   width: 100%;
+   height: auto;
+ }
+
+ .titleText {
+   margin: 0px;
+   font-size: 41px;
+   font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
+   color: rgb(137, 145, 239);
+   padding: .5px 0px 0px 0px;
+ }
+
+
  #songButton {
+  display: block;
    background-color: rgb(137, 145, 239);
-   border: none;
    color: white;
    padding: 15px 32px;
+   width: min(70vw, 200px);
+   height: auto;
    text-align: center;
-   text-decoration: none;
-   display: inline-block;
+   display: block;
    font-size: 16px;
-   margin: 20px 500px;
+   margin: 20px auto;
    cursor: pointer;
    border-radius: 12px;
    transition: background-color 0.3s;
@@ -71,30 +91,17 @@
 
  #songButton:hover {
    background-color: rgb(115, 125, 234);
-   margin: 19px 500px;
+   align-items: right;
+   margin: 20px auto;
    padding: 16px 33px 16px 33px;
  }
 
 
- .img {
-   margin: 5px 500px;
-   width: 200px;
-   border-radius: 5px;
-
- }
-
  .title {
-   width: 400%;
-   font-size: 100px;
+   width: 100%;
+   font-size: clamp(2rem, 7vw, 6.25rem);
    font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
    margin: 0px 0px 0px;
- }
-
- .aboutButton {
-   color: rgb(137, 145, 239);
-   margin-left: auto;
-   width: 120%;
-   font-size: 20px;
  }
 
  @media(max-width: 600px){

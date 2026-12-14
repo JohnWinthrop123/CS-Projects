@@ -15,11 +15,6 @@
    text-align: left;
  }
 
- .container {
-   flex-grow: 1;
-   height: 200px;
- }
-
  .titleContainer {
    display: flex;
    align-items: left;
@@ -35,23 +30,52 @@
    border-color: transparent;
    text-decoration-color: transparent;
    padding: 0px 0px 0px;
-   width: clamp(36px, 20vw, 50px);
+   width: 48px;
    height: auto;
    display: inline-flex;
    align-items: center;
  }
  .homeButton img {
    display: block;
-   width: clamp(1.5rem, 4vw, 3.1rem);
+   width: 100%;
    display: block;
+ }
+
+ .logInButton {
+   margin-left: auto;
+  flex-grow: 0;
+  flex-shrink: 0;
+  width: 48px;
+   margin: clamp();
+   background-color: transparent;
+   border-radius: 0%;
+   border-color: transparent;
+   text-decoration-color: transparent;
+   padding: 0px 0px 0px;
+   width: clamp(36px, 22vw, 50px);
+   height: auto;
+   display: inline-flex;
+   align-items: center;
+ }
+
+ .logInButton img {
+   display: block;
+   width: 100%;
+   height: auto;
  }
 
  .titleText {
    margin: 0px;
-   font-size: clamp(1.5rem, 4vw, 3.1rem);
+   font-size: 41px;
    font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
    color: rgb(137, 145, 239);
-   padding: 2px 0px 0px 0px;
+   padding: .5px 0px 0px 0px;
+ }
+
+ #description{
+  margin: 0px;
+  font-size: 20px;
+  text-align: left;
  }
 
  #songButton {
@@ -87,20 +111,11 @@
   border-radius: 5%;
 }
 
- 
-
  .title {
    width: 100%;
    font-size: clamp(2rem, 7vw, 6.25rem);
    font-family: 'Romance Noire', 'Arial Rounded MT Bold', sans-serif;
    margin: 0px 0px 0px;
- }
-
- .aboutButton {
-   color: rgb(137, 145, 239);
-   margin-left: auto;
-   width: 120%;
-   font-size: 20px;
  }
 
  @media(max-width: 600px){
